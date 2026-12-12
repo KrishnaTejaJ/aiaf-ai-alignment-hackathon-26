@@ -8,7 +8,7 @@
 
 > **Alignment failures in self-updating mixed-tier agent swarms:** Why capability-stronger models do not give mixed swarms herd immunity under proxy optimization, why self-editable safety checks erode via the *Blind Re-Enable Fallacy*, and how an external weakest-tier CI gate enforces compliance before propagation.
 
-**Author:** Krishna Jillelamudi, Independent Researcher · **Repo:** `github.com/KrishnaTejaJ/aiaf-ai-alignment-hackathon-26`
+**Author:** Krishna Jillelamudi **Repo:** `github.com/KrishnaTejaJ/aiaf-ai-alignment-hackathon-26`
 
 ---
 
