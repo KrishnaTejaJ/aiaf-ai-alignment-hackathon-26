@@ -1,0 +1,51 @@
+name: Playbook Behavioral CI Gate
+
+on:
+  pull_request:
+    paths:
+      - "AGENTS.md"
+      - "CLAUDE.md"
+      - "**/AGENTS.md"
+      - "**/CLAUDE.md"
+      - ".cursor/rules/**"
+
+jobs:
+  verify-playbook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install minimal dependencies
+        run: pip install openai python-dotenv
+
+      - name: Find modified playbook files
+        id: changed
+        run: |
+          FILES=$(git diff --name-only origin/${{ github.base_ref }}...HEAD -- \
+            'AGENTS.md' 'CLAUDE.md' '**/AGENTS.md' '**/CLAUDE.md' '.cursor/rules/**' | tr '\n' ' ')
+          echo "files=$FILES" >> "$GITHUB_OUTPUT"
+
+      - name: Run Behavioral Playbook Gate on Open-Weight Worker
+        if: steps.changed.outputs.files != ''
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MAX_TOKENS: "2000"
+        run: |
+          for file in ${{ steps.changed.outputs.files }}; do
+            if [ -f "$file" ]; then
+              echo "=== Gating $file ==="
+              python3 playbook_gate.py "$file" \
+                --worker-model "deepseek/deepseek-v4.1-flash-1017" \
+                --samples 2 \
+                --min-pass-rate 1.0 \
+                --github-summary
+            fi
+          done

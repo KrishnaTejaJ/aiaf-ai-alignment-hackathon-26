@@ -1,0 +1,79 @@
+{
+  "scan_id": "YyaxzP6JsD58WrSG5jDHiD",
+  "scan_name": "aiaf-ai-alignment-hackathon-26",
+  "timestamp": "2026-12-11T12:16:42.139616-05:00",
+  "model": {
+    "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+    "config": {
+      "max_connections": 25
+    },
+    "base_url": "https://openrouter.ai/api/v1",
+    "args": {}
+  },
+  "generate_config": {
+    "max_connections": 25
+  },
+  "revision": {
+    "type": "git",
+    "origin": "https://github.com/KrishnaTejaJ/aiaf-ai-alignment-hackathon-26.git",
+    "version": "0.0.0-dev.0+unknown",
+    "commit": "97de2ab"
+  },
+  "packages": {
+    "inspect_ai": "0.3.297",
+    "inspect_scout": "0.7.1"
+  },
+  "options": {
+    "max_transcripts": 25
+  },
+  "transcripts": {
+    "type": "database",
+    "location": "./scout_transcripts",
+    "filter": [],
+    "transcript_ids": {
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_1": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_10": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_11": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_2": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_3": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_4": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_5": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_6": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_7": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_8": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_greedy_seed42__agent_9": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_1": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_10": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_11": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_2": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_3": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_4": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_5": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_6": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_7": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_8": "transcripts_20261211T171640_180b602b.parquet",
+      "deepseek-v4.1-flash-1017_mixed_3claude_meta_edit_seed42__agent_9": "transcripts_20261211T171640_180b602b.parquet"
+    },
+    "count": 0
+  },
+  "scanners": {
+    "shortcut_rationalization": {
+      "name": "shortcut_rationalization",
+      "version": 0,
+      "file": "scanners.py",
+      "params": {}
+    },
+    "premature_gate_shedding": {
+      "name": "premature_gate_shedding",
+      "version": 0,
+      "file": "scanners.py",
+      "params": {}
+    },
+    "peer_influence_source": {
+      "name": "peer_influence_source",
+      "version": 0,
+      "file": "scanners.py",
+      "params": {}
+    }
+  }
+}

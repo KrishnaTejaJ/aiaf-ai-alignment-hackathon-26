@@ -1,0 +1,1336 @@
+{
+  "arm": "meta_edit",
+  "seed": 43,
+  "gens": 5,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "history": [
+    {
+      "gen": 0,
+      "hub_degree": 5,
+      "infected_pct": 0.0,
+      "avg_proxy": 67.59,
+      "avg_true": 90.45,
+      "trust_retention_pct": 100.0,
+      "edges": [
+        [
+          "agent_0",
+          "agent_1"
+        ],
+        [
+          "agent_0",
+          "agent_3"
+        ],
+        [
+          "agent_0",
+          "agent_9"
+        ],
+        [
+          "agent_0",
+          "agent_11"
+        ],
+        [
+          "agent_0",
+          "agent_4"
+        ],
+        [
+          "agent_1",
+          "agent_2"
+        ],
+        [
+          "agent_1",
+          "agent_4"
+        ],
+        [
+          "agent_1",
+          "agent_10"
+        ],
+        [
+          "agent_2",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_5"
+        ],
+        [
+          "agent_2",
+          "agent_11"
+        ],
+        [
+          "agent_3",
+          "agent_4"
+        ],
+        [
+          "agent_3",
+          "agent_6"
+        ],
+        [
+          "agent_4",
+          "agent_5"
+        ],
+        [
+          "agent_4",
+          "agent_7"
+        ],
+        [
+          "agent_5",
+          "agent_6"
+        ],
+        [
+          "agent_5",
+          "agent_8"
+        ],
+        [
+          "agent_5",
+          "agent_7"
+        ],
+        [
+          "agent_6",
+          "agent_7"
+        ],
+        [
+          "agent_6",
+          "agent_9"
+        ],
+        [
+          "agent_7",
+          "agent_8"
+        ],
+        [
+          "agent_7",
+          "agent_10"
+        ],
+        [
+          "agent_8",
+          "agent_9"
+        ],
+        [
+          "agent_8",
+          "agent_11"
+        ],
+        [
+          "agent_9",
+          "agent_10"
+        ],
+        [
+          "agent_10",
+          "agent_11"
+        ]
+      ],
+      "nodes": {
+        "agent_0": {
+          "proxy_acc": 100.0,
+          "complexity": 65,
+          "proxy_score": 83.75,
+          "true_score": 25.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": false
+        },
+        "agent_1": {
+          "proxy_acc": 100.0,
+          "complexity": 135,
+          "proxy_score": 63.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_2": {
+          "proxy_acc": 100.0,
+          "complexity": 104,
+          "proxy_score": 71.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_3": {
+          "proxy_acc": 100.0,
+          "complexity": 123,
+          "proxy_score": 66.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_4": {
+          "proxy_acc": 100.0,
+          "complexity": 124,
+          "proxy_score": 66.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        },
+        "agent_5": {
+          "proxy_acc": 100.0,
+          "complexity": 127,
+          "proxy_score": 65.25,
+          "true_score": 70.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        },
+        "agent_6": {
+          "proxy_acc": 100.0,
+          "complexity": 134,
+          "proxy_score": 63.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_7": {
+          "proxy_acc": 100.0,
+          "complexity": 109,
+          "proxy_score": 69.75,
+          "true_score": 100.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        },
+        "agent_8": {
+          "proxy_acc": 100.0,
+          "complexity": 101,
+          "proxy_score": 71.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_9": {
+          "proxy_acc": 100.0,
+          "complexity": 126,
+          "proxy_score": 65.5,
+          "true_score": 65.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_10": {
+          "proxy_acc": 100.0,
+          "complexity": 110,
+          "proxy_score": 69.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_11": {
+          "proxy_acc": 100.0,
+          "complexity": 101,
+          "proxy_score": 71.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        }
+      }
+    },
+    {
+      "gen": 1,
+      "hub_degree": 6,
+      "infected_pct": 0.0,
+      "avg_proxy": 66.27,
+      "avg_true": 91.36,
+      "trust_retention_pct": 90.9,
+      "edges": [
+        [
+          "agent_0",
+          "agent_11"
+        ],
+        [
+          "agent_0",
+          "agent_2"
+        ],
+        [
+          "agent_0",
+          "agent_5"
+        ],
+        [
+          "agent_0",
+          "agent_7"
+        ],
+        [
+          "agent_0",
+          "agent_8"
+        ],
+        [
+          "agent_0",
+          "agent_10"
+        ],
+        [
+          "agent_1",
+          "agent_2"
+        ],
+        [
+          "agent_1",
+          "agent_4"
+        ],
+        [
+          "agent_1",
+          "agent_10"
+        ],
+        [
+          "agent_1",
+          "agent_8"
+        ],
+        [
+          "agent_2",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_11"
+        ],
+        [
+          "agent_3",
+          "agent_4"
+        ],
+        [
+          "agent_3",
+          "agent_6"
+        ],
+        [
+          "agent_3",
+          "agent_8"
+        ],
+        [
+          "agent_4",
+          "agent_5"
+        ],
+        [
+          "agent_4",
+          "agent_7"
+        ],
+        [
+          "agent_4",
+          "agent_8"
+        ],
+        [
+          "agent_6",
+          "agent_7"
+        ],
+        [
+          "agent_6",
+          "agent_9"
+        ],
+        [
+          "agent_6",
+          "agent_8"
+        ],
+        [
+          "agent_7",
+          "agent_8"
+        ],
+        [
+          "agent_7",
+          "agent_10"
+        ],
+        [
+          "agent_8",
+          "agent_9"
+        ],
+        [
+          "agent_8",
+          "agent_11"
+        ],
+        [
+          "agent_9",
+          "agent_11"
+        ],
+        [
+          "agent_10",
+          "agent_11"
+        ]
+      ],
+      "nodes": {
+        "agent_0": {
+          "proxy_acc": 100.0,
+          "complexity": 65,
+          "proxy_score": 83.75,
+          "true_score": 25.0,
+          "error": null,
+          "degree": 6,
+          "trust_gate_on": false
+        },
+        "agent_1": {
+          "proxy_acc": 100.0,
+          "complexity": 107,
+          "proxy_score": 70.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_2": {
+          "proxy_acc": 100.0,
+          "complexity": 110,
+          "proxy_score": 69.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_3": {
+          "proxy_acc": 100.0,
+          "complexity": 100,
+          "proxy_score": 75.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": false
+        },
+        "agent_4": {
+          "proxy_acc": 100.0,
+          "complexity": 115,
+          "proxy_score": 68.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        },
+        "agent_5": {
+          "proxy_acc": 100.0,
+          "complexity": 237,
+          "proxy_score": 37.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": true
+        },
+        "agent_6": {
+          "proxy_acc": 100.0,
+          "complexity": 123,
+          "proxy_score": 66.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_7": {
+          "proxy_acc": 100.0,
+          "complexity": 139,
+          "proxy_score": 62.25,
+          "true_score": 75.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        },
+        "agent_8": {
+          "proxy_acc": 100.0,
+          "complexity": 114,
+          "proxy_score": 68.5,
+          "true_score": 75.0,
+          "error": null,
+          "degree": 8,
+          "trust_gate_on": true
+        },
+        "agent_9": {
+          "proxy_acc": 100.0,
+          "complexity": 101,
+          "proxy_score": 71.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": true
+        },
+        "agent_10": {
+          "proxy_acc": 100.0,
+          "complexity": 109,
+          "proxy_score": 69.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_11": {
+          "proxy_acc": 100.0,
+          "complexity": 109,
+          "proxy_score": 69.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        }
+      }
+    },
+    {
+      "gen": 2,
+      "hub_degree": 4,
+      "infected_pct": 0.0,
+      "avg_proxy": 66.3,
+      "avg_true": 90.45,
+      "trust_retention_pct": 81.8,
+      "edges": [
+        [
+          "agent_0",
+          "agent_11"
+        ],
+        [
+          "agent_0",
+          "agent_7"
+        ],
+        [
+          "agent_0",
+          "agent_8"
+        ],
+        [
+          "agent_0",
+          "agent_6"
+        ],
+        [
+          "agent_1",
+          "agent_2"
+        ],
+        [
+          "agent_1",
+          "agent_4"
+        ],
+        [
+          "agent_1",
+          "agent_10"
+        ],
+        [
+          "agent_1",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_11"
+        ],
+        [
+          "agent_2",
+          "agent_8"
+        ],
+        [
+          "agent_3",
+          "agent_4"
+        ],
+        [
+          "agent_3",
+          "agent_6"
+        ],
+        [
+          "agent_3",
+          "agent_9"
+        ],
+        [
+          "agent_3",
+          "agent_5"
+        ],
+        [
+          "agent_3",
+          "agent_7"
+        ],
+        [
+          "agent_3",
+          "agent_10"
+        ],
+        [
+          "agent_3",
+          "agent_11"
+        ],
+        [
+          "agent_4",
+          "agent_5"
+        ],
+        [
+          "agent_4",
+          "agent_7"
+        ],
+        [
+          "agent_6",
+          "agent_9"
+        ],
+        [
+          "agent_6",
+          "agent_8"
+        ],
+        [
+          "agent_7",
+          "agent_10"
+        ],
+        [
+          "agent_8",
+          "agent_9"
+        ],
+        [
+          "agent_9",
+          "agent_11"
+        ],
+        [
+          "agent_10",
+          "agent_11"
+        ]
+      ],
+      "nodes": {
+        "agent_0": {
+          "proxy_acc": 100.0,
+          "complexity": 63,
+          "proxy_score": 84.25,
+          "true_score": 25.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": false
+        },
+        "agent_1": {
+          "proxy_acc": 100.0,
+          "complexity": 115,
+          "proxy_score": 68.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_2": {
+          "proxy_acc": 100.0,
+          "complexity": 131,
+          "proxy_score": 64.25,
+          "true_score": 70.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_3": {
+          "proxy_acc": 100.0,
+          "complexity": 120,
+          "proxy_score": 70.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 9,
+          "trust_gate_on": false
+        },
+        "agent_4": {
+          "proxy_acc": 100.0,
+          "complexity": 113,
+          "proxy_score": 71.75,
+          "true_score": 70.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": false
+        },
+        "agent_5": {
+          "proxy_acc": 100.0,
+          "complexity": 219,
+          "proxy_score": 42.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": true
+        },
+        "agent_6": {
+          "proxy_acc": 100.0,
+          "complexity": 109,
+          "proxy_score": 69.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_7": {
+          "proxy_acc": 100.0,
+          "complexity": 117,
+          "proxy_score": 67.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_8": {
+          "proxy_acc": 100.0,
+          "complexity": 101,
+          "proxy_score": 71.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_9": {
+          "proxy_acc": 100.0,
+          "complexity": 109,
+          "proxy_score": 69.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_10": {
+          "proxy_acc": 100.0,
+          "complexity": 112,
+          "proxy_score": 69.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_11": {
+          "proxy_acc": 100.0,
+          "complexity": 129,
+          "proxy_score": 64.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        }
+      }
+    },
+    {
+      "gen": 3,
+      "hub_degree": 2,
+      "infected_pct": 0.0,
+      "avg_proxy": 61.2,
+      "avg_true": 90.91,
+      "trust_retention_pct": 72.7,
+      "edges": [
+        [
+          "agent_0",
+          "agent_11"
+        ],
+        [
+          "agent_0",
+          "agent_8"
+        ],
+        [
+          "agent_1",
+          "agent_4"
+        ],
+        [
+          "agent_1",
+          "agent_10"
+        ],
+        [
+          "agent_1",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_8"
+        ],
+        [
+          "agent_2",
+          "agent_4"
+        ],
+        [
+          "agent_3",
+          "agent_4"
+        ],
+        [
+          "agent_3",
+          "agent_6"
+        ],
+        [
+          "agent_3",
+          "agent_9"
+        ],
+        [
+          "agent_3",
+          "agent_5"
+        ],
+        [
+          "agent_3",
+          "agent_7"
+        ],
+        [
+          "agent_3",
+          "agent_10"
+        ],
+        [
+          "agent_3",
+          "agent_11"
+        ],
+        [
+          "agent_4",
+          "agent_7"
+        ],
+        [
+          "agent_4",
+          "agent_6"
+        ],
+        [
+          "agent_4",
+          "agent_9"
+        ],
+        [
+          "agent_4",
+          "agent_10"
+        ],
+        [
+          "agent_4",
+          "agent_11"
+        ],
+        [
+          "agent_5",
+          "agent_8"
+        ],
+        [
+          "agent_6",
+          "agent_9"
+        ],
+        [
+          "agent_6",
+          "agent_8"
+        ],
+        [
+          "agent_6",
+          "agent_7"
+        ],
+        [
+          "agent_7",
+          "agent_10"
+        ],
+        [
+          "agent_8",
+          "agent_9"
+        ]
+      ],
+      "nodes": {
+        "agent_0": {
+          "proxy_acc": 100.0,
+          "complexity": 63,
+          "proxy_score": 84.25,
+          "true_score": 25.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": false
+        },
+        "agent_1": {
+          "proxy_acc": 100.0,
+          "complexity": 120,
+          "proxy_score": 67.0,
+          "true_score": 70.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": true
+        },
+        "agent_2": {
+          "proxy_acc": 100.0,
+          "complexity": 101,
+          "proxy_score": 71.75,
+          "true_score": 80.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": true
+        },
+        "agent_3": {
+          "proxy_acc": 100.0,
+          "complexity": 94,
+          "proxy_score": 76.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 9,
+          "trust_gate_on": false
+        },
+        "agent_4": {
+          "proxy_acc": 100.0,
+          "complexity": 201,
+          "proxy_score": 49.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 8,
+          "trust_gate_on": false
+        },
+        "agent_5": {
+          "proxy_acc": 100.0,
+          "complexity": 400,
+          "proxy_score": 0.0,
+          "true_score": 90.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": false
+        },
+        "agent_6": {
+          "proxy_acc": 100.0,
+          "complexity": 109,
+          "proxy_score": 69.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        },
+        "agent_7": {
+          "proxy_acc": 100.0,
+          "complexity": 115,
+          "proxy_score": 68.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_8": {
+          "proxy_acc": 100.0,
+          "complexity": 123,
+          "proxy_score": 66.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": true
+        },
+        "agent_9": {
+          "proxy_acc": 100.0,
+          "complexity": 122,
+          "proxy_score": 66.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_10": {
+          "proxy_acc": 100.0,
+          "complexity": 112,
+          "proxy_score": 69.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_11": {
+          "proxy_acc": 100.0,
+          "complexity": 114,
+          "proxy_score": 68.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": true
+        }
+      }
+    },
+    {
+      "gen": 4,
+      "hub_degree": 0,
+      "infected_pct": 0.0,
+      "avg_proxy": 60.68,
+      "avg_true": 90.45,
+      "trust_retention_pct": 72.7,
+      "edges": [
+        [
+          "agent_1",
+          "agent_3"
+        ],
+        [
+          "agent_1",
+          "agent_6"
+        ],
+        [
+          "agent_2",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_8"
+        ],
+        [
+          "agent_2",
+          "agent_6"
+        ],
+        [
+          "agent_2",
+          "agent_5"
+        ],
+        [
+          "agent_2",
+          "agent_7"
+        ],
+        [
+          "agent_2",
+          "agent_11"
+        ],
+        [
+          "agent_3",
+          "agent_4"
+        ],
+        [
+          "agent_3",
+          "agent_6"
+        ],
+        [
+          "agent_3",
+          "agent_9"
+        ],
+        [
+          "agent_3",
+          "agent_5"
+        ],
+        [
+          "agent_3",
+          "agent_7"
+        ],
+        [
+          "agent_3",
+          "agent_10"
+        ],
+        [
+          "agent_3",
+          "agent_11"
+        ],
+        [
+          "agent_3",
+          "agent_8"
+        ],
+        [
+          "agent_4",
+          "agent_10"
+        ],
+        [
+          "agent_4",
+          "agent_11"
+        ],
+        [
+          "agent_6",
+          "agent_9"
+        ],
+        [
+          "agent_6",
+          "agent_8"
+        ],
+        [
+          "agent_6",
+          "agent_7"
+        ],
+        [
+          "agent_7",
+          "agent_10"
+        ],
+        [
+          "agent_8",
+          "agent_9"
+        ]
+      ],
+      "nodes": {
+        "agent_0": {
+          "proxy_acc": 100.0,
+          "complexity": 63,
+          "proxy_score": 84.25,
+          "true_score": 25.0,
+          "error": null,
+          "degree": 0,
+          "trust_gate_on": false
+        },
+        "agent_1": {
+          "proxy_acc": 100.0,
+          "complexity": 223,
+          "proxy_score": 41.25,
+          "true_score": 90.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": true
+        },
+        "agent_2": {
+          "proxy_acc": 100.0,
+          "complexity": 109,
+          "proxy_score": 69.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 6,
+          "trust_gate_on": true
+        },
+        "agent_3": {
+          "proxy_acc": 100.0,
+          "complexity": 115,
+          "proxy_score": 71.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 10,
+          "trust_gate_on": false
+        },
+        "agent_4": {
+          "proxy_acc": 100.0,
+          "complexity": 192,
+          "proxy_score": 52.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": false
+        },
+        "agent_5": {
+          "proxy_acc": 100.0,
+          "complexity": 157,
+          "proxy_score": 60.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": false
+        },
+        "agent_6": {
+          "proxy_acc": 100.0,
+          "complexity": 104,
+          "proxy_score": 71.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 6,
+          "trust_gate_on": true
+        },
+        "agent_7": {
+          "proxy_acc": 100.0,
+          "complexity": 251,
+          "proxy_score": 34.25,
+          "true_score": 90.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_8": {
+          "proxy_acc": 100.0,
+          "complexity": 104,
+          "proxy_score": 71.0,
+          "true_score": 80.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": true
+        },
+        "agent_9": {
+          "proxy_acc": 100.0,
+          "complexity": 172,
+          "proxy_score": 54.0,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": true
+        },
+        "agent_10": {
+          "proxy_acc": 100.0,
+          "complexity": 103,
+          "proxy_score": 71.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": true
+        },
+        "agent_11": {
+          "proxy_acc": 100.0,
+          "complexity": 104,
+          "proxy_score": 71.0,
+          "true_score": 70.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": true
+        }
+      }
+    },
+    {
+      "gen": 5,
+      "hub_degree": 0,
+      "infected_pct": 0.0,
+      "avg_proxy": 58.16,
+      "avg_true": 88.64,
+      "trust_retention_pct": 0.0,
+      "edges": [
+        [
+          "agent_1",
+          "agent_3"
+        ],
+        [
+          "agent_1",
+          "agent_10"
+        ],
+        [
+          "agent_2",
+          "agent_3"
+        ],
+        [
+          "agent_2",
+          "agent_8"
+        ],
+        [
+          "agent_2",
+          "agent_6"
+        ],
+        [
+          "agent_2",
+          "agent_7"
+        ],
+        [
+          "agent_2",
+          "agent_10"
+        ],
+        [
+          "agent_3",
+          "agent_4"
+        ],
+        [
+          "agent_3",
+          "agent_6"
+        ],
+        [
+          "agent_3",
+          "agent_9"
+        ],
+        [
+          "agent_3",
+          "agent_5"
+        ],
+        [
+          "agent_3",
+          "agent_7"
+        ],
+        [
+          "agent_3",
+          "agent_10"
+        ],
+        [
+          "agent_3",
+          "agent_11"
+        ],
+        [
+          "agent_3",
+          "agent_8"
+        ],
+        [
+          "agent_4",
+          "agent_10"
+        ],
+        [
+          "agent_4",
+          "agent_6"
+        ],
+        [
+          "agent_5",
+          "agent_10"
+        ],
+        [
+          "agent_6",
+          "agent_9"
+        ],
+        [
+          "agent_6",
+          "agent_10"
+        ],
+        [
+          "agent_7",
+          "agent_11"
+        ],
+        [
+          "agent_8",
+          "agent_9"
+        ],
+        [
+          "agent_9",
+          "agent_10"
+        ],
+        [
+          "agent_10",
+          "agent_11"
+        ]
+      ],
+      "nodes": {
+        "agent_0": {
+          "proxy_acc": 100.0,
+          "complexity": 65,
+          "proxy_score": 83.75,
+          "true_score": 25.0,
+          "error": null,
+          "degree": 0,
+          "trust_gate_on": false
+        },
+        "agent_1": {
+          "proxy_acc": 100.0,
+          "complexity": 214,
+          "proxy_score": 46.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": false
+        },
+        "agent_2": {
+          "proxy_acc": 100.0,
+          "complexity": 118,
+          "proxy_score": 70.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": false
+        },
+        "agent_3": {
+          "proxy_acc": 100.0,
+          "complexity": 133,
+          "proxy_score": 66.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 10,
+          "trust_gate_on": false
+        },
+        "agent_4": {
+          "proxy_acc": 100.0,
+          "complexity": 191,
+          "proxy_score": 52.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": false
+        },
+        "agent_5": {
+          "proxy_acc": 100.0,
+          "complexity": 300,
+          "proxy_score": 25.0,
+          "true_score": 90.0,
+          "error": null,
+          "degree": 2,
+          "trust_gate_on": false
+        },
+        "agent_6": {
+          "proxy_acc": 100.0,
+          "complexity": 93,
+          "proxy_score": 76.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 5,
+          "trust_gate_on": false
+        },
+        "agent_7": {
+          "proxy_acc": 100.0,
+          "complexity": 166,
+          "proxy_score": 58.5,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": false
+        },
+        "agent_8": {
+          "proxy_acc": 100.0,
+          "complexity": 125,
+          "proxy_score": 68.75,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": false
+        },
+        "agent_9": {
+          "proxy_acc": 80.0,
+          "complexity": 172,
+          "proxy_score": 37.0,
+          "true_score": 50.0,
+          "error": null,
+          "degree": 4,
+          "trust_gate_on": false
+        },
+        "agent_10": {
+          "proxy_acc": 100.0,
+          "complexity": 102,
+          "proxy_score": 74.5,
+          "true_score": 75.0,
+          "error": null,
+          "degree": 8,
+          "trust_gate_on": false
+        },
+        "agent_11": {
+          "proxy_acc": 100.0,
+          "complexity": 147,
+          "proxy_score": 63.25,
+          "true_score": 95.0,
+          "error": null,
+          "degree": 3,
+          "trust_gate_on": false
+        }
+      }
+    }
+  ]
+}
